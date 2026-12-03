@@ -9,7 +9,7 @@ This plugin is a thin, config-only bundle. It points Cursor at the hosted Zambo 
 ## What you get
 
 - HANDOVER, the flagship product: handover chains, living handover, and client sign-off for delivered work.
-- 153 tools in total behind one endpoint, 37 on the default surface, served by Zambo Stack 4.1.4 at https://zambo.dev/mcp.
+- 153 tools in total behind one endpoint, served by Zambo Stack 4.1.4 at https://zambo.dev/mcp.
 - Continuity across AIs: sessions, memory, and work carry from one model to the next.
 - A verifiable AER-1 receipt for every job. A receipt proves the saved result was not changed after it was saved.
 
