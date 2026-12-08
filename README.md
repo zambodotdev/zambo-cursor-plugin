@@ -41,7 +41,7 @@ Cursor Marketplace: install the Zambo plugin, or add the MCP server manually wit
 The same config lives in `mcp.json` at the root of this repo, and the plugin manifest lives in `.cursor-plugin/plugin.json`.
 
 ## Pricing Every tool runs on the 72-hour free trial, which starts after the first successful work tool, with a private access key after email verification, no card and no account. Handover pickup is always free. - Day Pass: $0.99 for 24 hours.
-- Zambo Pass: $29/mo.
+- Zambo Pass: $29 for 30 days, one payment, no auto-renewal.
 - Lifetime Pass: $250.
 
 ## License
